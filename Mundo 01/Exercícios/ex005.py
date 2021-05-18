@@ -4,8 +4,13 @@
 
 n = int(input("Digite um número inteiro: "))
 
-sucesso = n + 1
-print("O sucesso de {} é: {}!".format(n, sucesso))
-
 antecessor = n - 1
-print("O antecessor de {} é: {}!".format(n, antecessor))
+sucessor = n + 1
+
+print("O antecessor de {} é {} e o seu sucesso é {}!".format(n, antecessor, sucessor))
+
+# resolução do professor
+
+# n = int(input("Digite um número inteiro: "))
+
+# print("Analisando o valor {}, seu antecessor é {} e o seu sucessor é {}!".format(n, (n-1), (n+1)))

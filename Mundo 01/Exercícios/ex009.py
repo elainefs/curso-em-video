@@ -40,4 +40,6 @@ else:
             multiplicacao = n * i
             print(n, "x", i, "=", multiplicacao)
             i = i + 1        
+
+# na aula o professor fez print por print
     
