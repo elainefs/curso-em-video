@@ -1,0 +1,21 @@
+body {
+  background: rgb(11, 145, 185);
+  font: normal 15pt Arial;
+}
+
+header {
+  text-align: center;
+  color: #fff;
+}
+
+div {
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+footer {
+  text-align: center;
+  color: #fff;
+  font-style: italic;
+}
